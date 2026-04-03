@@ -1,0 +1,11 @@
+Product_ID,Product_Name,Category,Stock_Quantity,Units_Sold,Price,Cost,Region
+P001,Laptop,Technology,50,120,60000,45000,East
+P002,Smartphone,Technology,80,200,30000,20000,West
+P003,Chair,Furniture,150,90,3000,2000,South
+P004,Table,Furniture,100,70,7000,5000,North
+P005,Headphones,Technology,200,150,2000,1200,East
+P006,Sofa,Furniture,40,30,25000,18000,West
+P007,Watch,Accessories,120,110,5000,3000,South
+P008,Bag,Accessories,180,140,1500,800,North
+P009,Monitor,Technology,60,80,15000,10000,East
+P010,Shoes,Accessories,160,130,4000,2500,West
